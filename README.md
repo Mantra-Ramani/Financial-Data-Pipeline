@@ -20,8 +20,7 @@ on SPY and nine S&P 500 sector ETFs, with out-of-sample validation and transacti
   versus buy-and-hold.
 
 ## Results
-> Fill this in from `results/results_summary.csv` after you run the code. Report what you found,
-> including if the strategy did NOT beat buy-and-hold.
+>  including if the strategy did NOT beat buy-and-hold.
 
 ![Out-of-sample equity curves](results/equity_curves_test.png)
 
