@@ -20,7 +20,6 @@ URL = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
 DB_PATH = "financial_data.db"
 TABLE_NAME = "sp500_companies"
 
-# Wikipedia asks scrapers to identify themselves. Replace with your own email.
 USER_AGENT = "StudentResearch/1.0 (mantraramani178@gmail.com)"
 
 
