@@ -36,6 +36,8 @@ on SPY and nine S&P 500 sector ETFs, using out-of-sample validation and transact
 
 ![Out-of-sample equity curves](results/equity_curves_test.png)
 
+*Each panel has its own y-axis scale. Flat blue segments are periods when the strategy is in cash.*
+
 | Asset | Pair | Test Sharpe (strat) | Test Sharpe (B&H) | Max DD (strat) | Max DD (B&H) | Alpha t-stat |
 |---|---|---|---|---|---|---|
 | SPY | 50/200 | 0.61 | 0.79 | -33.7% | -33.7% | -0.27 |
